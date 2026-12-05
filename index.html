@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-look="gazette">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Goliath</title>
-    <meta name="description" content="Goliath — personal, local-first life dashboard" />
-    <meta name="theme-color" content="#faf8f2" />
+    <meta name="description" content="Goliath, a private panel of hobbies and interests" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#E9E1CF" />
     <meta name="color-scheme" content="light" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -13,18 +14,17 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
-    <script type="module" crossorigin src="/assets/index-bUUTHAel.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-AA7JRFkn.css">
+    <script type="module" crossorigin src="/assets/index-BGB2IEGf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-dzo9q4zR.css">
   <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
   <body>
-    <div class="app">
-      <header class="topbar">
-        <a class="brand" href="#/"><img src="/icons/favicon.svg" alt="" width="28" height="28" /><span>Goliath</span></a>
-        <button id="burger" class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-      </header>
-      <nav id="menu" class="menu" hidden aria-label="Menu"></nav>
-      <main id="main" class="main" tabindex="-1"></main>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <div class="stage">
+        <header id="mast" class="mast"></header>
+        <main id="main" class="main" tabindex="-1"></main>
+        <footer class="foot"><span id="build"></span></footer>
+      </div>
     </div>
-    <footer class="foot"><span id="build"></span></footer>
   </body>
 </html>
